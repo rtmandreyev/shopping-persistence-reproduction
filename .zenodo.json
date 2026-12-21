@@ -1,0 +1,30 @@
+{
+  "upload_type": "software",
+  "title": "Reproduction materials for: Heterogeneity, Latent State or Purchase History? Known-Truth Limits on Attributing Persistence in a Household Purchase Panel",
+  "version": "1.1.0",
+  "creators": [
+    {
+      "name": "Andreyev, Artyom",
+      "affiliation": "Arizona State University"
+    }
+  ],
+  "description": "<p>Code, frozen aggregate results and checks that reproduce the numbers, tables and figures of the paper \"Heterogeneity, Latent State or Purchase History? Known-Truth Limits on Attributing Persistence in a Household Purchase Panel\" (version 1.1). A single entry point verifies every reported number against its source, recomputes the known-truth and real-panel verdicts from stored simulation moments and, given the Complete Journey files, recomputes the empirical results.</p><p>The Complete Journey data (dunnhumby) and the stored responses of the learned decision models are not included. See README.md and NOTICE.md.</p>",
+  "notes": "The MIT license applies to the original source code only (src/, scripts/, sql/, repro/, tests/, reproduce.py, reproduce.sh). The manuscript, the business brief, the figures, the aggregate results derived from the Complete Journey data and the cited literature are not covered by it; see NOTICE.md.",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "state dependence",
+    "unobserved heterogeneity",
+    "agent-based models",
+    "known-truth evaluation",
+    "model adequacy",
+    "consumer panel data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/rtmandreyev/shopping-persistence-reproduction/tree/v1.1.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

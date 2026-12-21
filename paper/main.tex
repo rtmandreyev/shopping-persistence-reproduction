@@ -37,7 +37,7 @@
 \title{Heterogeneity, Latent State or Purchase History?\\[2pt]
 \large Known-Truth Limits on Attributing Persistence in a Household Purchase Panel}
 \author{Artyom Andreyev\\ \small Arizona State University}
-\date{\small October 2026}
+\date{\small December 2026}
 
 \begin{document}
 \maketitle
@@ -51,21 +51,23 @@ persistence. They imply different responses to an intervention: only under own-h
 dependence does a purchase induced by a promotion itself change the household's later behavior.
 All three can generate similar observed persistence, and no causal design examined in the retailer's campaign
 records is credible. In the real panel, household fixed effects cut the week-to-week association
-almost in half, and a model with only stable household differences reproduces essentially none
-of the remaining dynamics. A procedure comparing a persistent latent state with own-history
-dependence is tested on simulated panels with known mechanisms, including history effects from
-learned decision models in forms it does not assume. It never attributed persistence to
-purchase history in a tested world without it. At its reference tolerance, and conditional on
-calibration to the real panel, it detected history of the form it assumes in at most 65 percent
-of panels and none of the evaluated learned history effects, including those of an exploratory
-third model. On the real panel the comparison is unresolved: under the study's household-bootstrap
-uncertainty specification, the data reject stable differences alone but do not identify the
-dynamic mechanism behind the rest.
+almost in half. A model comparison then rejects stable household differences alone, in both
+tested forms and under the study's household-bootstrap uncertainty specification, but
+does not distinguish a persistent latent state from own-history dependence. Simulated panels
+with known mechanisms, including history effects from learned decision models in forms the
+comparison does not assume, show why this is not evidence against own-history dependence.
+Conditional on calibration to the real panel, the comparison never attributed persistence to
+purchase history in a tested world without it, but at its reference tolerance it detected history
+of the form it assumes in at most 65 percent of panels and none of the evaluated learned history
+effects, including those of an exploratory third model.
 \end{abstract}
 
 \medskip
-\noindent\textbf{Keywords:} state dependence; unobserved heterogeneity; persistence;
-agent-based models; known-truth evaluation; model adequacy; consumer panel data.
+\noindent\textbf{Keywords:} state dependence; unobserved heterogeneity; agent-based models;
+known-truth evaluation; model adequacy; consumer panel data.
+
+\smallskip
+\noindent\textbf{JEL codes:} C15; C23; C52; D12; M31.
 
 % ----------------------------------------------------------------------------
 \section{Introduction}
@@ -189,8 +191,12 @@ That heterogeneity and state dependence can look alike has been known since the 
 cited above. This paper measures what it means in practice for one real panel and its
 observation process: what each step of a standard diagnostic sequence can establish, how
 often a cautious model comparison misattributes and detects, and how that changes outside
-the mechanisms it assumes. Table~\ref{tab:evidence} sets out the sequence. None of it is a
-causal claim about households.
+the mechanisms it assumes. The empirical application motivates the known-truth evaluation, and
+the evaluation determines how the empirical result should be read. The comparison rejects stable
+differences alone but does not attribute the persistence that remains. In the known-truth worlds
+it never named purchase history where there was none and often missed it where it was present,
+so its unresolved verdict on the real panel is not evidence that history effects are absent.
+Table~\ref{tab:evidence} sets out the sequence. None of it is a causal claim about households.
 
 \begin{table}[htbp]
 \centering\small
@@ -452,10 +458,12 @@ than defended (Appendix~\ref{app:did}). None of this shows that the coupons had 
 
 No treatment effect is estimated. That decision reflects what these records can identify, and
 it would change only with new institutional information, such as eligibility
-rosters, randomized holdouts or targeting rules. Where purchases are moved by randomized
-variation, the effect of a purchase on later purchases can be identified directly.
-\citet{gabel2026} do this for brand choice, using randomly assigned coupons as an encouragement
-to buy. The campaign records here contain no such variation. For the rest of the paper every
+rosters, randomized holdouts or targeting rules. A randomized promotion identifies the effect of
+being promoted. The effect of the purchases it induces on later purchases needs a further
+assumption, chiefly that the promotion affects later purchases only through the purchases it
+causes. \citet{gabel2026} use randomly assigned coupons in this way, as an encouragement to buy,
+and identify a local average treatment effect of current on future brand choices for the
+households whose purchases the coupons shift. The campaign records here contain no such variation. For the rest of the paper every
 coefficient stays descriptive, and the question of mechanism has to be approached another way.
 
 % ----------------------------------------------------------------------------
@@ -734,7 +742,8 @@ heterogeneity. Eight are AR(1) latent states of the maintained A1$'$ form, at di
 of persistence $\rho$ and amplitude. Six lie outside that family, two of each of three kinds:
 a hidden Markov state that switches between two discrete levels with fixed weekly
 probabilities, an AR(1) state whose persistence differs from household to household, and an
-AR(1) state combined with a periodic routine. Panel (b) asks the opposite question. Each point
+AR(1) state combined with a periodic routine that raises and lowers the propensity to shop in
+alternate weeks, the pattern a two-week pay cycle might produce. Panel (b) asks the opposite question. Each point
 is a world in which own-history dependence of the A2 form is installed, placed on the
 horizontal axis by its one-week effect $\Delta_1$, and the vertical axis gives the share of
 panels correctly classified \verdict{history-favoured}. Together, the two panels show the
@@ -831,9 +840,14 @@ evidence that history effects are absent. In-family detection never reached 80 p
 reference tolerance, was at most 65 percent even for effects of 15 to 30 points, and was
 near zero for effects of 10 points or less, so the unresolved verdict leaves room for history
 effects of an economically meaningful size. Under the study's household-bootstrap uncertainty
-specification, what the data reject is the simplest explanation,
-that persistence reflects stable differences between households of the two tested forms and
-nothing else. They do not say which of the two dynamic explanations is right.
+specification, the comparison rejects the simplest explanation, that persistence reflects stable
+differences between households of the two tested forms and nothing else. What remains depends on
+the heterogeneity specification. The latent family is rejected under neither specification (adequate
+under the mixture, inconclusive under logit-normal heterogeneity), and the history family of the assumed
+geometric form is rejected under logit-normal heterogeneity but not under the mixture. No
+comparative verdict favors either family at any tolerance, and what survives is conditional on
+the five moments, the tolerance rule and the two maintained families. Rejecting the geometric
+history family under one specification does not rule out own-history dependence of other forms.
 
 % ----------------------------------------------------------------------------
 \section{Known truths from learned decision models}
@@ -1064,7 +1078,11 @@ response net of its average over needs, and $\theta\in\{0.25,0.5,0.75,1\}$ scale
 response (Appendix~\ref{app:anchored}). The construction keeps the analyst's skeleton: the
 heterogeneity layer, the logit scale, the four-week window and the need chain. What the model
 supplies is the size of the response to every four-week record at every frequency and need
-level, and that shape is not the geometric stock of A2.
+level, and that shape is not the geometric stock of A2. In A2 a single decay parameter fixes how
+much each past week counts. Here each four-week record has its own measured response, and that
+response depends on what else the model is told: stating the long-run frequency reduces it for every model, stating need changes it
+in directions that differ by model, and the Jev versions partly reread the household's type from
+its recent history (Appendix~\ref{app:policies}).
 
 Fifteen designs per model combine latent need, irrelevant history (in original order or
 resampled) and own history at the four values of $\theta$. Three models, fifteen designs and two heterogeneity specifications give 90 truths.
@@ -1204,7 +1222,7 @@ The two diagnostics make different kinds of mistakes. The naive rule responds to
 persistence of every kind: depending on the learned model, it flagged latent need and
 irrelevant history as readily as genuine history. The model comparison is conservative by
 design, since it asks which family is sufficient for the dynamics. It made no false
-attribution in any tested setting, in its own families or outside them, but it detected history
+attribution to purchase history in any tested setting, in its own families or outside them, but it detected history
 only when the effect was large and of the form it assumed, and it named none of the evaluated
 learned history truths.
 
@@ -1224,11 +1242,16 @@ responsible in each case.
 
 In the real panel, models in which households differ only in stable shopping rates, in both
 forms tested, reproduce essentially none of the within-household dynamics of weekly shopping at
-this retailer, while a latent state and purchase history both remain possible. History effects
-of 10 points or less would almost certainly not have been found, larger ones only sometimes,
+this retailer, while a latent state remains possible and own-history dependence is not ruled
+out. History effects of the assumed form of 10 points or less would almost certainly not have
+been found at the reference tolerance, larger ones only sometimes,
 and effects of a different form were not attributed to history at all. For the promotion
-question of the Introduction, the data therefore cannot say whether a visit brought about by a
-promotion raises the chance of later visits.
+question of the Introduction, the comparison therefore cannot say whether a visit brought about
+by a promotion raises the chance of later visits, and repeat visits by promoted households are
+not, by themselves, evidence that it does. A campaign run with a randomized holdout group would
+identify the campaign's total effect on later visits. Separating the part due to the induced
+visits themselves requires further assumptions or a design built for that purpose, such as the
+encouragement design of \citet{gabel2026}.
 
 The same evidence bears on how persistence is read more generally. In the known-truth worlds,
 persistence that survives fixed effects and a predictive gain from recent purchases both arose
@@ -1236,9 +1259,14 @@ from mechanisms in which past purchases have no effect, so neither establishes o
 dependence on its own. Known-truth simulations measured both of the model comparison's error rates,
 which together describe a procedure that avoided false attribution at the cost of limited
 detection. Truths from outside the maintained families
-showed how far the verdicts depend on those families. The \verdict{unresolved} verdicts in
-this paper mark where the data could not separate the two families, and the
-\verdict{neither} verdicts mark mechanisms that neither maintained family could reproduce.
+showed how far the verdicts depend on those families. The \verdict{unresolved} verdicts mark
+where the two families could not be separated on these five moments, and the
+\verdict{neither} verdicts mark mechanisms that neither maintained family could reproduce. Three
+things limit that separation, and the design does not tell them apart: the information in the
+purchase histories themselves, the information the five moments keep, and the restrictions of the
+two maintained families. The results therefore do not show that no analysis of these data could
+distinguish the explanations. Methods that use other features of the histories, or randomized
+variation such as that of \citet{gabel2026}, might.
 
 The causal section reached a similar position by a different route. There the coupon
 regression could be estimated, but without a defensible account of how households were
@@ -1294,7 +1322,11 @@ The known-truth rates are conditional on calibrating the simulated families to t
 and the families were not refitted to each simulated panel. Simulated households are independent
 and share no common weekly shocks, while in the real panel the week-by-week sums that drive the
 regression's standard errors are strongly autocorrelated, so the operating characteristics are
-measured for a simpler dependence structure. Admissibility checks only the distribution of
+measured for a simpler dependence structure. The simulated households also have no holidays,
+seasons, travel or shopping at other retailers. Such features can produce runs of purchases and
+recency effects without any effect of past purchases, and the families represent them only as far
+as a stable propensity, a persistent latent state or, in two of the false-attribution truths, the
+alternating routine can. Admissibility checks only the distribution of
 shopping rates, so an admissible history truth can have dynamics unlike the real panel's, and
 detection is measured only on admissible truths, which excludes some strong history truths that
 distort that distribution, such as the 15-point in-family truth under logit-normal heterogeneity. In family, detection is low at the reference tolerance, partly because of the
@@ -1334,8 +1366,9 @@ tolerance it detected large history effects of its own form in at most 65 percen
 and it named none of the evaluated learned ones: for the small Jev effects both families mostly fit,
 and for the larger ones of the exploratory Mercury model mostly neither did. These rates are
 conditional on calibrating the simulated families to the real panel. Which explanation of persistence one ends up with therefore
-depends on which mechanisms one is willing to assume. The data in this panel narrow that set,
-by rejecting stable differences alone in both tested forms, but they do not choose within it.
+depends on which mechanisms one is willing to assume. The comparison narrows that set by
+rejecting stable differences alone in both tested forms, but it does not establish which dynamic
+mechanism accounts for the remaining persistence.
 
 % ----------------------------------------------------------------------------
 \section*{AI assistance disclosure}
@@ -2154,8 +2187,11 @@ designs, $\Delta_1$ for H designs) run from 5.2 to 33.8 points.}
 \end{table}
 
 \FloatBarrier
+% Production amendment 1 (layout only): keeps Appendix G on page 40.
+\vspace{-\baselineskip}
 \section{Reproducibility}
 \label{app:repro}
+\enlargethispage{\baselineskip}
 
 The analysis was governed by versioned decision records, written stage by stage before each
 stage was run, and every later change of design is recorded with its reason. Four deviations from
@@ -2170,8 +2206,8 @@ had failed the admissibility check, and was fixed before any anchored truth was 
 (Section~\ref{sec:learned}). Mercury's stability screen was replaced after it stopped data
 collection, by a rule whose construction was chosen with the stop's outcome known, so Mercury's
 results are exploratory (Appendix~\ref{app:policies}). The grid-resolution diagnostic in
-Appendix~\ref{app:adequacy} was run after an independent audit of the repository and is not part
-of the recorded design. The stored model responses allow
+Appendix~\ref{app:adequacy} was run after an independent audit of the repository, is not part
+of the recorded design and, since it changes no reported rate, is not counted among the four. The stored model responses allow
 every simulation to be rebuilt without querying the models again, and the figures are drawn
 directly from the recorded results without recomputation. The public reproduction package,
 \texttt{shopping-persistence-reproduction} (Data and code availability), verifies the reported numbers, recomputes the known-truth and real-panel verdicts

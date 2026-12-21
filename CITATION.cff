@@ -7,6 +7,7 @@ authors:
     given-names: Artyom
     affiliation: "Arizona State University"
 license: MIT
+version: "1.1.0"
 repository-code: "https://github.com/rtmandreyev/shopping-persistence-reproduction"
 abstract: "Code, frozen aggregate results and checks that reproduce the paper's numbers, tables and figures. The Complete Journey data and the stored learned-model responses are not included. The MIT license covers the source code only; see NOTICE.md."
 keywords:
@@ -27,4 +28,4 @@ preferred-citation:
   institution:
     name: "Arizona State University"
   year: 2026
-  month: 10
+  month: 12

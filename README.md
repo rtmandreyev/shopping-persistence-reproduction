@@ -219,6 +219,12 @@ Andreyev, Artyom (2026). "Heterogeneity, Latent State or Purchase History? Known
 on Attributing Persistence in a Household Purchase Panel." Working paper, Arizona State
 University. Machine-readable metadata are in [`CITATION.cff`](CITATION.cff).
 
+## Versions
+
+Release 1.1.0 (December 2026) carries version 1.1 of the paper, revised for journal submission.
+The version submitted to Arizona State University (manuscript version 5) is preserved at tag
+`v1.0.0`. The results, numbers, tables and figures are the same in both.
+
 ## License
 
 The original source code is under the MIT license ([`LICENSE`](LICENSE)). The Complete Journey
