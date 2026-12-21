@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Andreyev
     given-names: Artyom
+    orcid: "https://orcid.org/0009-0006-6110-3865"
     affiliation: "Arizona State University"
 license: MIT
 version: "1.1.0"
@@ -24,6 +25,7 @@ preferred-citation:
   authors:
     - family-names: Andreyev
       given-names: Artyom
+      orcid: "https://orcid.org/0009-0006-6110-3865"
       affiliation: "Arizona State University"
   institution:
     name: "Arizona State University"

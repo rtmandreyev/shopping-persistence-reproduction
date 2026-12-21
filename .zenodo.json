@@ -5,12 +5,13 @@
   "creators": [
     {
       "name": "Andreyev, Artyom",
-      "affiliation": "Arizona State University"
+      "affiliation": "Arizona State University",
+      "orcid": "0009-0006-6110-3865"
     }
   ],
-  "description": "<p>Code, frozen aggregate results and checks that reproduce the numbers, tables and figures of the paper \"Heterogeneity, Latent State or Purchase History? Known-Truth Limits on Attributing Persistence in a Household Purchase Panel\" (version 1.1). A single entry point verifies every reported number against its source, recomputes the known-truth and real-panel verdicts from stored simulation moments and, given the Complete Journey files, recomputes the empirical results.</p><p>The Complete Journey data (dunnhumby) and the stored responses of the learned decision models are not included. See README.md and NOTICE.md.</p>",
-  "notes": "The MIT license applies to the original source code only (src/, scripts/, sql/, repro/, tests/, reproduce.py, reproduce.sh). The manuscript, the business brief, the figures, the aggregate results derived from the Complete Journey data and the cited literature are not covered by it; see NOTICE.md.",
-  "license": "mit",
+  "description": "<p>Code, frozen aggregate results and checks that reproduce the numbers, tables and figures of the paper \"Heterogeneity, Latent State or Purchase History? Known-Truth Limits on Attributing Persistence in a Household Purchase Panel\" (version 1.1). A single entry point verifies every reported number against its source, recomputes the known-truth and real-panel verdicts from stored simulation moments and, given the Complete Journey files, recomputes the empirical results.</p><p>The Complete Journey data (dunnhumby) and the stored responses of the learned decision models are not included. See README.md and NOTICE.md.</p><p><b>Licensing scope.</b> The MIT license applies only to the original source code (src/, scripts/, sql/, repro/, tests/, reproduce.py and reproduce.sh). The manuscript and the business brief are copyright of the author, all rights reserved. The figures and aggregate results derived from dunnhumby's Complete Journey data are provided for checking the paper's results; no license is granted for them, and third-party rights may apply. No part of this archive is under a Creative Commons license. See NOTICE.md.</p>",
+  "notes": "Mixed rights; no single license covers this archive. MIT applies to the original source code only. Manuscript and business brief: copyright the author, all rights reserved. Figures and aggregate results derived from a third-party dataset: no license granted; third-party rights may apply. See NOTICE.md.",
+  "license": "notspecified",
   "access_right": "open",
   "keywords": [
     "state dependence",
@@ -22,8 +23,13 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://github.com/rtmandreyev/shopping-persistence-reproduction",
+      "relation": "isVersionOf",
+      "resource_type": "software"
+    },
+    {
       "identifier": "https://github.com/rtmandreyev/shopping-persistence-reproduction/tree/v1.1.0",
-      "relation": "isSupplementTo",
+      "relation": "isIdenticalTo",
       "resource_type": "software"
     }
   ]
